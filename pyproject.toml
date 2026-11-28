@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "durkit"
+version = "0.1.0"
+description = "Parse, convert, add, subtract and format human durations, ISO 8601 durations (PT1H30M) and clock timestamps (HH:MM:SS). Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["duration", "iso8601", "time", "parser", "cli"]
+
+[project.scripts]
+durkit = "durkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["durkit*"]
